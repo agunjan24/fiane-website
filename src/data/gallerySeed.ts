@@ -13,6 +13,16 @@ import { DIWALI_POST_URL } from "./diwali2026";
  */
 export const gallerySeed: SocialPost[] = [
   {
+    id: "seed-thanksgiving-food-drive",
+    platform: "facebook",
+    text: "Diwali & Thanksgiving Food Drive 2026.",
+    imageUrl: "/images/gallery/thanksgiving-cover-carts.jpg",
+    permalink: "https://www.facebook.com/FIANewEngland/",
+    timestamp: "2026-11-19T20:00:00Z",
+    likes: 0,
+    comments: 0,
+  },
+  {
     id: "seed-diwali-group",
     platform: "facebook",
     text: "Diwali 2026 at the Rhode Island State House.",

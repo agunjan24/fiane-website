@@ -32,7 +32,7 @@ There is no test suite.
 ## Architecture
 
 The site is a single page (`src/app/page.tsx`) that stacks section components in fixed order:
-Navbar → Hero → HeroCarousel → SaveTheDate → event recap sections (newest first: Diwali2026 →
+Navbar → Hero → HeroCarousel → SaveTheDate → event recap sections (newest first: ThanksgivingFoodDrive2026 → Diwali2026 →
 IndiaDayParade → Freedom250 → Sept11Remembrance) → SocialCarousel → About → Events → SocialFeed →
 Gallery → Contact → Footer. Each lives in `src/components/` as a self-contained section.
 
