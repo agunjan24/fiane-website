@@ -36,6 +36,18 @@ export const events: Event[] = [
     isPast: false,
   },
   {
+    id: "12",
+    title: "Diwali & Thanksgiving Food Drive",
+    date: "November 19, 2026",
+    time: "November 19–22",
+    location: "Worcester County, MA & Rhode Island",
+    description:
+      "Volunteers and donors shopped, loaded and delivered pantry staples to five community partners: Worcester County Food Bank, Flourish at Thrive, Why Me & Sherry's House, the Rhode Island Community Food Bank, and Loaves & Fishes.",
+    image: "/images/gallery/thanksgiving-cover-carts.jpg",
+    isPast: true,
+    detailsHref: "#thanksgiving-food-drive-2026",
+  },
+  {
     id: "11",
     title: "Diwali Celebration & Food Donation Ceremony",
     date: "November 7, 2026",
